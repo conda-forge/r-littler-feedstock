@@ -3,7 +3,7 @@
 
 package:
   name: r-littler
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 73d367b1d030c5c47b5aca63eec40a8dafb84e3e10c669d93c70ef2d6994d83d
 
 build:
-  number: 0
+  number: 1
   skip: true  # [not unix]
   rpaths:
     - lib/R/lib/
